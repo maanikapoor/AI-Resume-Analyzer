@@ -1,0 +1,28 @@
+.gauge-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px auto;
+}
+
+.gauge-svg {
+  transform: rotate(-90deg);
+}
+
+.gauge-indicator {
+  transition: stroke-dashoffset 0.5s ease-in-out;
+}
+
+.gauge-text {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gauge-percentage {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
